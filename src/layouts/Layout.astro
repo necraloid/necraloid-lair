@@ -1,0 +1,30 @@
+---
+import Header from "./Header.astro";
+import "../styles.css";
+
+export interface Props {
+    title: string;
+}
+
+const { title } = Astro.props;
+export const prerender = true;
+---
+
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="description" content="don't crawl me" />
+        <meta name="viewport" content="width=device-width" />
+        <link rel="icon" type="image/x-icon" href="/favicon.png" />
+        <meta name="generator" content={Astro.generator} />
+        <title>{title}</title>
+    </head>
+    <body>
+        <div class="page-container bg-stone-900 border border-amber-50">
+            <Header/>
+            <slot />
+        </div>
+    </body>
+    <script src="https://keepandroidopen.org/banner.js?size=minimal&animation=off"></script>
+</html>

@@ -1,0 +1,34 @@
+---
+import Image from "astro/components/Image.astro";
+export const prerender = true;
+
+---
+<style>
+    .routes {
+        font-size: 15px;
+        font-weight: bold;
+    }
+</style>
+
+<header>
+    <div class="justify-between flex items-center shadow-inner shadow-stone-500">
+        <h1 style="font-size: 30px;" class="text-white">
+            Necraloid's lair
+        </h1>
+        <a href="/">
+            <Image
+                    src="/favicon.png"
+                    alt="favicon"
+                    width={80}
+                    height={80}
+                    loading="eager"
+            />
+        </a>
+    </div>
+        <div class="flex justify-around items-center">
+            <a href="/" class="routes">home</a>
+            <a href="/about" class="routes">about</a>
+            <a href="/projects" class="routes">projects</a>
+        </div>
+    <div class="border-double border border-stone-400 mt-3 mb-3" />
+</header>

@@ -1,0 +1,56 @@
+---
+import Image from "astro/components/Image.astro";
+import pavilion from "../assets/images/pav.webp";
+import computer from "/public/computer.gif"
+import Layout from "../layouts/Layout.astro";
+
+export const prerender = true;
+---
+<Layout title="Projects">
+    <div class="flex justify-between content-center items-center">
+        <h1>Projects</h1>
+        <p class="mt-4" style="font-size: 10px"><i>or at least the most important</i></p>
+    </div>
+
+    <h2>Homelab</h2>
+
+    <Image
+            src={computer}
+            alt="A computer, doing the around the world"
+            class="float-right size-1/3 mt-2 ml-4 mb-1"
+            loading="eager"
+    />
+    <p class="text-justify">
+        This page is running inside a good old 2015's <a
+            href="https://icecat.biz/us/p/hp/f9j18uar/pavilion+x360-notebooks-11-n010dx-26413644.html" rel="noreferrer"
+            target="_blank" translate="no">HP Pavilion x360</a>,
+        it was my mom's computer for a long while until she got a new laptop and this one became
+        the vessel for my most important goal. Internet sovereignty. <br>
+
+        This humble dual-core machine is running Nextcloud, Vaultwarden, Minecraft Rust, Navidrome, Pi-Hole, Piped
+        and all its modules; Everything inside Podman containers in a Debian system.
+        And guess what, all of it still under the gigabyte of RAM usage! <a
+            href="https://github.com/necraloid/homeserver" target="_blank">Try it yourself</a>.
+    </p>
+
+    <h2 translate="no">Assistant Neural Interface</h2> <i></i>
+    <p class="text-justify">
+        Assistant Neural Interface was a research driven project by my institute, its goal was
+        to create an augmented debate experience by using AI Speech-to-Text, machine learning semantic relations
+        and its graphical representation using VizNetwork. Check the published articles.<br>
+        It is not open-source as of writing this section but I will
+        make a hard fork and release it to the public... eventually.
+    </p>
+
+    <h2>Low-energy passive alarm system for apartments and rented rooms</h2>
+    <p class="text-justify">
+        An independent research driven project, given the civil security concerns in latin-american territory
+        we thought that everyone deserves to have a little peace of mind in their safe place, this project integrates
+        an ESP32 microcontroller, HAL, proximity and PIR sensors, its main focus is a low initial cost and constant low
+        energy drain.
+        <a href="https://www.overleaf.com/project/6b084fadc36416d77639414b/share#c892504264189fcf7c6c024a34e6a4a344d48d2d9eab0449"
+           rel="noreferrer" target="_blank"> Read the article</a> ||
+        <a href="https://github.com/necraloid/security-deploy" rel="noopener" target="_blank"> Check the source</a>
+        (alpha)
+    </p>
+</Layout>

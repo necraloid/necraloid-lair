@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url(/JetBrainsMono-Medium.ttf);
+}
+html {
+  background-color: #000000;
+  color: #FFFFFF;
+}
+body {
+
+}
+.page-container {
+  margin: auto;
+  padding: 1rem 1rem;
+  max-width: 80ch;
+  min-height: 100%;
+  display: block;
+  line-height: 1.75;
+  font-size: 14px;
+}
+a:visited {
+  color: #888888;
+  font-weight: bold;
+}
+a {
+  color: white;
+  font-family: "JetBrains Mono", monospace;
+  font-weight: bolder;
+}
+
+h1,
+h3,
+h4,
+h5,
+h6 {
+  margin: 1rem 0 1rem;
+  font-size: 23px;
+  font-family: "JetBrains Mono", monospace;
+  color: gainsboro;
+}
+h2 {
+  font-size: 18px;
+  font-family: "JetBrains Mono", monospace;
+  color: gainsboro;
+}
+
+p,
+ul,
+ol {
+  font-family: monospace;
+  margin-bottom: 1rem;
+  color: gainsboro;
+}
+
+img {
+  height: auto;
+  max-width: 100%;
+}

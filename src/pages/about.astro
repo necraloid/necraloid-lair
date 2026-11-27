@@ -1,0 +1,26 @@
+---
+import Layout from "../layouts/Layout.astro";
+import ASCII from "../components/ASCII.astro";
+
+export const prerender = true;
+---
+<Layout title="About Necraloid">
+    <section>
+    <h1>About</h1>
+        <ASCII class="float-right"/>
+    <p class="text-justify">
+        Hi, I'm Necraloid, a software developer, researcher and a <i>(retired)</i> photographer.
+        I have a passion for technology and enjoy exploring new concepts in the field of computer science.
+        My work focuses on strengthening deployment infrastructure by improving reproducibility value, security and performance.<br>
+        Whereas my design philosophy is represented in this page, I like to keep stuff stupidly simple.
+        I also have a strong interest in open-source software and contribute to open-source projects, either with code, documentation or sponsoring them.
+    </p>
+    <p>
+        Currently I am working on a homelab project, a personal server that hosts various services and applications,
+        check it out in the <a href="/projects">projects</a> page.
+    </p>
+    </section>
+    <section>
+        <p>Check the <a href="/contact">contact</a> page</p>
+    </section>
+</Layout>

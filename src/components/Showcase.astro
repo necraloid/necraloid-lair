@@ -1,0 +1,13 @@
+---
+import Image from "astro/components/Image.astro"
+import {gifs} from "./showcase.ts";
+---
+<section class="grid grid-cols-5 gap-2 content-between bottom">
+    {gifs.map((gif) => (
+        (gif.href && (
+            <a href={gif.href} target="_blank" rel="noopener noreferrer">
+                <Image src={gif.src} alt={gif.alt} width={88} height={31} loading={"eager"}/>
+            </a>
+        )) || (<Image src={gif.src} alt={gif.alt} width={88} height={31} loading={"eager"}/>)
+    ))}
+</section>

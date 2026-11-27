@@ -1,0 +1,21 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Image from "astro/components/Image.astro";
+
+export const prerender = true;
+---
+<Layout title="404 - Got lost?">
+    <div class="flex justify-center content-center items-center flex-col">
+            <h1 style="font-size: 100px;">404</h1>
+            <p>
+                My bad, I couldn't find that page. But check this shit out. mmmmmmmm crispy and noisy type-D batteries.
+            </p>
+            <Image
+                    src="/favicon.png"
+                    alt="favicon"
+                    width={500}
+                    height={500}
+                    loading={"eager"}
+            />
+    </div>
+</Layout>

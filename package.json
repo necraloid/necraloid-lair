@@ -1,0 +1,48 @@
+{
+  "name": "@keystatic/templates-astro",
+  "version": "0.0.73",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Thinkmill/keystatic/",
+    "directory": "templates/astro"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro",
+    "lint": "eslint . --fix",
+    "lint:check": "eslint .",
+    "format": "prettier --write .",
+    "fix": "bun run format && bun run lint",
+    "test": "vitest",
+    "check": "astro check",
+    "typecheck": "tsc --noEmit",
+    "build-preview": "bun run build && bun run preview"
+  },
+  "dependencies": {
+    "@astrojs/markdoc": "^2.1.2",
+    "@astrojs/node": "^11.1.9",
+    "@astrojs/react": "^6.0.6",
+    "@keystatic/astro": "^6.0.0",
+    "@keystatic/core": "^0.6.9",
+    "@markdoc/markdoc": "^0.5.11",
+    "@tailwindcss/vite": "^4.3.3",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "astro": "^7.4.3",
+    "astro-seo": "^1.2.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.3",
+    "yaml": "^2.9.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "eslint": "^10.15.0",
+    "lint": "^1.2.2",
+    "node": "^26.13.0",
+    "prettier": "^3.10.1"
+  }
+}

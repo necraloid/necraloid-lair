@@ -1,0 +1,24 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import { getPost } from "../../lib/posts";
+
+export const prerender = false;
+
+const { slug } = Astro.params;
+const post = slug ? await getPost(slug) : undefined;
+if (!post) Astro.response.status = 404;
+---
+
+<Layout title={post?.title ?? "Post not found"} post={true}>
+    {post ? (
+        <>
+            <h1>{post.title}</h1>
+            <div set:html={post.html} />
+        </>
+    ) : (
+            <section class="flex justify-center items-center h-screen">
+                <h1 class="text-3xl font-bold text-white">Post not found</h1>
+                <p><i>or no longer available</i></p>
+            </section>
+    )}
+</Layout>

@@ -1,7 +1,7 @@
 ---
 import Layout from "../layouts/Layout.astro";
 import Showcase from "../components/Showcase.astro";
-import { getPosts } from "../lib/posts";
+import {getPosts} from "../lib/posts";
 
 export const prerender = false;
 
@@ -28,19 +28,23 @@ function isoToWhatever(isoString?: string): string {
 
 <Layout title="Necraloid's lair">
     <Showcase/>
-    <div class="border-dashed border border-white mt-3 mb-3" />
+    <div class="border-dashed border border-white mt-3 mb-3"/>
     <div>
         <p>
             Hello there, welcome to my page! Here you can find some stuff about me and my projects.
         </p>
         <h2 style="font-size: 30px; margin-bottom: 5px">Posts</h2>
-        <ul>
-            {sortedPosts.map((post) => (
-                <li class="flex justify-between">
-                    <a href={`/posts/${post.slug}`}>{post.title}</a>
-                    <p class="text-stone-400">[{isoToWhatever(post.publishedDate)}]</p>
-                </li>
-            ))}
-        </ul>
+        {sortedPosts.length === 0 ? (
+                <p>No posts available, I am probably procrastinating or digging deep into rabbit holes</p>
+        ) : (
+                <ul>
+                    {sortedPosts.map((post) => (
+                            <li class="flex justify-between">
+                                <a href={`/posts/${post.slug}`}>{post.title}</a>
+                                <p class="text-stone-400">[{isoToWhatever(post.publishedDate)}]</p>
+                            </li>
+                    ))}
+                </ul>
+        )}
     </div>
 </Layout>

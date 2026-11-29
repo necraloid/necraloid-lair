@@ -11,6 +11,7 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
+    "start": "HOST=0.0.0.0 bun dist/server/entry.mjs",
     "astro": "astro",
     "lint": "eslint . --fix",
     "lint:check": "eslint .",

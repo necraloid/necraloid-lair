@@ -21,6 +21,16 @@ bun run build
 ```bash
 bun run preview
 ```
+
+To run the built standalone server directly with Bun:
+
+```bash
+bun run start
+```
+
+This binds to all network interfaces. For a local-only launch, use
+`HOST=127.0.0.1 bun dist/server/entry.mjs`.
+
 #### Enjoy: 
 [http://localhost:4321](http://localhost:4321)
 
@@ -30,5 +40,4 @@ bun run preview
 > it is used for the admin panel and keystatic doesn't have any authentication as of the last commit to this README
 >
 > **[http://localhost:4321/keystatic](http://localhost:4321/keystatic)**
-
 

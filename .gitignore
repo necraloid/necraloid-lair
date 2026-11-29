@@ -3,5 +3,4 @@ dist/
 .astro/
 .idea/
 .vscode/
-/posts
 CHANGELOG.md

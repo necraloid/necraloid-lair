@@ -1,43 +1,52 @@
+import debian from "/public/88x31/debian.gif"
+import podman from "/public/88x31/podman.gif"
+import tavoid from "/public/88x31/thevoid.gif"
+import cloudflare from "/public/88x31/cloudflare.gif"
+import desktop from "/public/88x31/bestdesktop.gif"
+import ralsei from "/public/88x31/ralseismokingadart.gif"
+import fckfb from "/public/88x31/fckfb.gif"
+import fckgl from "/public/88x31/fckgoogle.gif"
+
 export interface Gif {
     alt: string
-    src: string
+    src: any
     href?: string
 }
 
 export const gifs: Gif[] = [
     {
         alt: "Debian",
-        src: "/88x31/debian.gif",
+        src: debian,
         href: "https://www.debian.org/",
     },
     {
         alt: "Podman",
-        src: "/88x31/podman.gif",
+        src: podman,
         href:"https://podman.io/",
     },
     {
         alt: "ta void",
-        src: "/88x31/thevoid.gif"
+        src: tavoid
     },
     {
         alt: "Cloudflare",
-        src: "/88x31/cloudflare.gif",
+        src: cloudflare,
     },
     {
         alt: "Desktop",
-        src: "/88x31/bestdesktop.gif",
+        src: desktop,
     },
     {
         alt: "ralsei?",
-        src: "/88x31/ralseismokingadart.gif"
+        src: ralsei
     },
     {
         alt: "f-facebook",
-        src: "/88x31/fckfb.gif"
+        src: fckfb
     },
     {
         alt: "f-google",
-        src: "/88x31/fckgoogle.gif",
+        src: fckgl,
         href: "https://keepandroidopen.org"
     }
 ]

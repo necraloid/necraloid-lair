@@ -1,7 +1,8 @@
 ---
 import Image from "astro/components/Image.astro";
-export const prerender = true;
+import favicon from "/public/favicon.png"
 
+export const prerender = true;
 ---
 <style>
     .routes {
@@ -17,7 +18,7 @@ export const prerender = true;
         </h1>
         <a href="/">
             <Image
-                    src="/favicon.png"
+                    src={favicon}
                     alt="favicon"
                     width={80}
                     height={80}

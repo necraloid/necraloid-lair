@@ -1,5 +1,6 @@
 ---
 import Layout from "../layouts/Layout.astro";
+import batteries from "/public/favicon.png"
 import Image from "astro/components/Image.astro";
 
 export const prerender = true;
@@ -11,7 +12,7 @@ export const prerender = true;
                 My bad, I couldn't find that page. But check this shit out. mmmmmmmm crispy and noisy type-D batteries.
             </p>
             <Image
-                    src="/favicon.png"
+                    src={batteries}
                     alt="favicon"
                     width={500}
                     height={500}

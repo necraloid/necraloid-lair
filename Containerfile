@@ -8,8 +8,13 @@ COPY keystatic.config.ts .
 COPY src/ src/
 RUN bun run build
 
-FROM docker.io/oven/bun:1.4.5-slim
+FROM docker.io/node:26.13-alpine
 WORKDIR /app
+COPY /posts /app/posts
+COPY package.json .
+RUN npm install -g bun
+RUN bun install --production
+RUN bun install sharp
 COPY --from=builder /app/dist /app/dist
 
 # Posts should come from a volume so they survive container restarts, use absolute paths in the podman run command:

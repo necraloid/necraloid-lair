@@ -8,8 +8,12 @@ COPY keystatic.config.ts .
 COPY src/ src/
 RUN bun run build
 
+# A word on this image, for some reason the sharp dependency relies heavily on Node.js despite creating this project with bun from scratch
+# This is a bug from the library, I've already opened a pull request in its repository to support bun runtime natively
+# until someone attends that issue, this image will be around 0.9GB, peak web development experience.
 FROM docker.io/node:26.13-alpine
 WORKDIR /app
+# Create posts directory, otherwise Keystatic will fail to run
 COPY /posts /app/posts
 COPY package.json .
 RUN npm install -g bun
@@ -17,11 +21,10 @@ RUN bun install --production
 RUN bun install sharp
 COPY --from=builder /app/dist /app/dist
 
-# Posts should come from a volume so they survive container restarts, use absolute paths in the podman run command:
+# Posts should come from a volume in your host so they survive container restarts, use absolute paths in the podman run command:
 # -v "/path/to/posts:/app/posts"
-# Deprecated: COPY posts/ /app/posts
 
-# exposing all interfaces, you can scope it later
+# exposing all interfaces inside the container, you can scope it later
 ENV HOST=0.0.0.0
 ENV PORT=4334
 EXPOSE 4334

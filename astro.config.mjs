@@ -7,6 +7,7 @@ import tailwindcss from "@tailwindcss/vite";
 
 // https://astro.build/config
 export default defineConfig({
+  site: "https://necralo.id",
   output: "server",
   adapter: node({ mode: "standalone" }),
   cache: {
@@ -15,9 +16,9 @@ export default defineConfig({
   routeRules: {
     "/posts/*": { ssr: true },
     "/": { ssr: true },
-    "/about": { ssr: false, maxAge: 60 * 10, swr: 60 },
-    "/contact": { ssr: false, maxAge: 60 * 10, swr: 60 },
-    "/projects": { ssr: false, maxAge: 60 * 10, swr: 60 },
+    "/about": { ssr: false},
+    "/contact": { ssr: false },
+    "/projects": { ssr: false },
   },
   integrations: [react(), markdoc(), keystatic()],
   vite: {

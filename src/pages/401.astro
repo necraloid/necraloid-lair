@@ -1,0 +1,23 @@
+---
+import Layout from "../layouts/Layout.astro";
+import reject from "../assets/reject.webp"
+import Image from "astro/components/Image.astro";
+
+export const prerender = true;
+---
+<Layout title="401 - How did we get here?">
+    <div class="flex justify-center content-center items-center flex-col">
+        <h1 style="font-size: 100px;">401</h1>
+        <p>
+            Wait, what the hell are you doing here? You're not supposed to be here. <a href="/">Get back to the page</a>
+        </p>
+        <Image
+                src={reject}
+                alt="favicon"
+                width={300}
+                height={300}
+                loading={"eager"}
+        />
+        <p class="mt-0" style="font-size: 10px">Anubis by <a href="https://anubis.techaro.lol/"> Techaro</a></p>
+    </div>
+</Layout>

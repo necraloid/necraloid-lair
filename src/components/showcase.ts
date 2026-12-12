@@ -6,6 +6,9 @@ import desktop from "/public/88x31/bestdesktop.gif"
 import ralsei from "/public/88x31/ralseismokingadart.gif"
 import fckfb from "/public/88x31/fckfb.gif"
 import fckgl from "/public/88x31/fckgoogle.gif"
+import wtfpl from "/public/88x31/wtfpl-badge-1.png"
+import parental from "/public/88x31/parental.gif"
+import steam from "/public/88x31/steam.gif"
 
 export interface Gif {
     alt: string
@@ -13,7 +16,7 @@ export interface Gif {
     href?: string
 }
 
-export const gifs: Gif[] = [
+export const featured: Gif[] = [
     {
         alt: "Debian",
         src: debian,
@@ -48,5 +51,19 @@ export const gifs: Gif[] = [
         alt: "f-google",
         src: fckgl,
         href: "https://keepandroidopen.org"
+    },
+    {
+        alt: "parental advisory",
+        src: parental
+    },
+    {
+        alt: "steam",
+        src: steam,
+        href: "https://steamcommunity.com/profiles/76561198416544652/"
+    },
+    {
+        alt: "license",
+        src: wtfpl,
+        href: "https://www.wtfpl.net"
     }
 ]

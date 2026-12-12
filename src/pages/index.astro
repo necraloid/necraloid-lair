@@ -29,10 +29,13 @@ function isoToWhatever(isoString?: string): string {
 <Layout title="Necraloid's lair">
     <Showcase/>
     <div class="border-dashed border border-white mt-3 mb-3"/>
-    <div>
-        <p>
-            Hello there, welcome to my page! Here you can find some stuff about me and my projects.
-        </p>
+        <section title="Quickstart">
+            <p>
+                Hello there, welcome to my website! Here you can find some stuff about me and my projects. <br/>
+                Care to check the <a href="/privacy">privacy policy</a> first?
+            </p>
+        </section>
+        <section title="Posts">
         <h2 style="font-size: 30px; margin-bottom: 5px">Posts</h2>
         {sortedPosts.length === 0 ? (
                 <p>No posts available, I am probably procrastinating or digging deep into rabbit holes</p>
@@ -46,5 +49,5 @@ function isoToWhatever(isoString?: string): string {
                     ))}
                 </ul>
         )}
-    </div>
+        </section>
 </Layout>

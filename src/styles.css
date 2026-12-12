@@ -52,6 +52,7 @@ ol {
   font-family: monospace;
   margin-bottom: 1rem;
   color: gainsboro;
+  text-align: justify;
 }
 
 img {

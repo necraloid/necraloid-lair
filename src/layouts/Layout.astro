@@ -16,12 +16,11 @@ export const prerender = true;
 <html lang="en">
 <head>
     <SEO
-            titleTemplate={title === "Necraloid's lair" ? "Necraloid's lair" : "%s | Necraloid's lair"}
-            titleDefault="Necraloid's lair"
-            description={post ? "Nah, I'm not setting up SEO for posts, just read it" : "What? You expected to find a well-structured SEO description?"}
+            titleTemplate={title === "Necraloid's lair" ? "Necraloid's lair" : `${title} | Necraloid's lair`}
+            description={post ? "Nah, I'm not setting up SEO for posts, just read it" : "What? You expected to find a well-structured SEO description for a post?"}
             openGraph={{
                 basic: {
-                    title: "batteries",
+                    title: title,
                     type: "favicon",
                     image: "/favicon.png",
                 },
@@ -31,7 +30,7 @@ export const prerender = true;
     <meta name="viewport" content="width=device-width"/>
     <link rel="icon" type="image/x-icon" href="/favicon.png"/>
     <meta name="generator" content={Astro.generator}/>
-    <title>{title}</title>
+    <title>{title} | Necraloid's Lair</title>
 </head>
 <body>
 <div class="page-container bg-stone-900 border border-amber-50">

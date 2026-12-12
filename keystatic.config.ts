@@ -1,7 +1,5 @@
 import {config, fields, collection} from "@keystatic/core";
-
-const today = new Date().toISOString().substring(0, 10);
-
+new Date().toISOString().substring(0, 10);
 export default config({
     storage: {
         kind: "local",
